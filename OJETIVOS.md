@@ -13,4 +13,4 @@ Desarrollar un sistema web para el asesoramiento de las personas con problemas d
   Distribuir correctamente la información seleccionada para el entendimiento del lector.
   Anunciar la página web.
  Realizar un video donde se evidencien instrucciones de esta página web.
-  Publicar el video en youtube para guiar a las personas cuando estén dentro de la página web
+  Publicar el video en youtube para guiar a las personas cuando estén dentro de la página web.
