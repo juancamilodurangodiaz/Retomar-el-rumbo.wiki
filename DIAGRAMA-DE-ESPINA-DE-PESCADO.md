@@ -1,1 +1,1 @@
-/Users/Camilo%20Diaz/Downloads/espina%20de%20pescado%20-%20drogadiccion.webp
+![](https://s4.aconvert.com/convert/p3r68-cdx67/ab4hb-poyx9.webp)
