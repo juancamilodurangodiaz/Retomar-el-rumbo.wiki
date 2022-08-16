@@ -1,1 +1,1 @@
-![](https://s4.aconvert.com/convert/p3r68-cdx67/ab4hb-poyx9.webp)
+![Diagrama de espina de pescado](file:///C:/Users/Camilo%20Diaz/Downloads/awayj-p3ct1.webp)
